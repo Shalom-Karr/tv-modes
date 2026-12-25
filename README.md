@@ -87,6 +87,7 @@ With `--meeting`, the side screen changes to the meeting view two minutes before
 
 ## Limits
 - Windows 11 only. Tested on one laptop with one TV and one side screen.
+- The full setup has not been tested on a clean Windows yet.
 - The layouts are made for a 16:9 TV.
 - Two screens of the same model have the same id, so it can't tell them apart.
 - It finds PowerToys only if it is installed for your user, not for the whole computer.
