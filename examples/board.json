@@ -1,0 +1,13 @@
+{
+  "example": true,
+  "title": "Board",
+  "stats": [
+    { "label": "Orders this week", "value": "128", "note": "14 more than last week", "color": "teal" },
+    { "label": "Waiting", "value": "9", "note": "oldest 2 days", "color": "warm" },
+    { "label": "Shipped", "value": "112", "note": "all on time", "color": "blue" },
+    { "label": "Returned", "value": "3", "note": "this month", "color": "violet" }
+  ],
+  "days": { "title": "Orders a day", "rows": [["Mon", 21], ["Tue", 26], ["Wed", 18], ["Thu", 31], ["Fri", 24], ["Sat", 6], ["Sun", 2]] },
+  "bars": { "title": "Where they come from", "rows": [["Website", 71], ["Phone", 32], ["Shop", 19], ["Email", 6]] },
+  "table": { "title": "Shops", "head": ["Shop", "Orders", "Open now"], "rows": [["North", 58, "Yes"], ["Harbor", 41, "Yes"], ["Old Town", 29, "No"]] }
+}

@@ -1,0 +1,279 @@
+{
+ "custom-layouts": [
+  {
+   "uuid": "{7B1D5C52-3A0E-4E63-9C41-5F0E65C4A901}",
+   "name": "Right half",
+   "type": "grid",
+   "info": {
+    "rows": 1,
+    "columns": 2,
+    "rows-percentage": [
+     10000
+    ],
+    "columns-percentage": [
+     5000,
+     5000
+    ],
+    "cell-child-map": [
+     [
+      0,
+      1
+     ]
+    ],
+    "show-spacing": true,
+    "spacing": 4,
+    "sensitivity-radius": 20
+   }
+  },
+  {
+   "uuid": "{7B1D5C52-3A0E-4E63-9C41-5F0E65C4A902}",
+   "name": "Right third",
+   "type": "grid",
+   "info": {
+    "rows": 1,
+    "columns": 2,
+    "rows-percentage": [
+     10000
+    ],
+    "columns-percentage": [
+     6667,
+     3333
+    ],
+    "cell-child-map": [
+     [
+      0,
+      1
+     ]
+    ],
+    "show-spacing": true,
+    "spacing": 4,
+    "sensitivity-radius": 20
+   }
+  },
+  {
+   "uuid": "{7B1D5C52-3A0E-4E63-9C41-5F0E65C4A903}",
+   "name": "Right two thirds",
+   "type": "grid",
+   "info": {
+    "rows": 1,
+    "columns": 2,
+    "rows-percentage": [
+     10000
+    ],
+    "columns-percentage": [
+     3333,
+     6667
+    ],
+    "cell-child-map": [
+     [
+      0,
+      1
+     ]
+    ],
+    "show-spacing": true,
+    "spacing": 4,
+    "sensitivity-radius": 20
+   }
+  },
+  {
+   "uuid": "{7B1D5C52-3A0E-4E63-9C41-5F0E65C4A904}",
+   "name": "Right half, left split",
+   "type": "grid",
+   "info": {
+    "rows": 2,
+    "columns": 2,
+    "rows-percentage": [
+     6000,
+     4000
+    ],
+    "columns-percentage": [
+     5000,
+     5000
+    ],
+    "cell-child-map": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "show-spacing": true,
+    "spacing": 4,
+    "sensitivity-radius": 20
+   }
+  },
+  {
+   "uuid": "{7B1D5C52-3A0E-4E63-9C41-5F0E65C4A905}",
+   "name": "Right third, left split",
+   "type": "grid",
+   "info": {
+    "rows": 2,
+    "columns": 2,
+    "rows-percentage": [
+     6000,
+     4000
+    ],
+    "columns-percentage": [
+     6667,
+     3333
+    ],
+    "cell-child-map": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "show-spacing": true,
+    "spacing": 4,
+    "sensitivity-radius": 20
+   }
+  },
+  {
+   "uuid": "{7B1D5C52-3A0E-4E63-9C41-5F0E65C4A906}",
+   "name": "Right two thirds, left split",
+   "type": "grid",
+   "info": {
+    "rows": 2,
+    "columns": 2,
+    "rows-percentage": [
+     6000,
+     4000
+    ],
+    "columns-percentage": [
+     3333,
+     6667
+    ],
+    "cell-child-map": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "show-spacing": true,
+    "spacing": 4,
+    "sensitivity-radius": 20
+   }
+  },
+  {
+   "uuid": "{7B1D5C52-3A0E-4E63-9C41-5F0E65C4A907}",
+   "name": "Right two fifths",
+   "type": "grid",
+   "info": {
+    "rows": 1,
+    "columns": 2,
+    "rows-percentage": [
+     10000
+    ],
+    "columns-percentage": [
+     6000,
+     4000
+    ],
+    "cell-child-map": [
+     [
+      0,
+      1
+     ]
+    ],
+    "show-spacing": true,
+    "spacing": 4,
+    "sensitivity-radius": 20
+   }
+  },
+  {
+   "uuid": "{7B1D5C52-3A0E-4E63-9C41-5F0E65C4A908}",
+   "name": "Right three fifths",
+   "type": "grid",
+   "info": {
+    "rows": 1,
+    "columns": 2,
+    "rows-percentage": [
+     10000
+    ],
+    "columns-percentage": [
+     4000,
+     6000
+    ],
+    "cell-child-map": [
+     [
+      0,
+      1
+     ]
+    ],
+    "show-spacing": true,
+    "spacing": 4,
+    "sensitivity-radius": 20
+   }
+  },
+  {
+   "uuid": "{7B1D5C52-3A0E-4E63-9C41-5F0E65C4A909}",
+   "name": "Right two fifths, left split",
+   "type": "grid",
+   "info": {
+    "rows": 2,
+    "columns": 2,
+    "rows-percentage": [
+     6000,
+     4000
+    ],
+    "columns-percentage": [
+     6000,
+     4000
+    ],
+    "cell-child-map": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "show-spacing": true,
+    "spacing": 4,
+    "sensitivity-radius": 20
+   }
+  },
+  {
+   "uuid": "{7B1D5C52-3A0E-4E63-9C41-5F0E65C4A910}",
+   "name": "Right three fifths, left split",
+   "type": "grid",
+   "info": {
+    "rows": 2,
+    "columns": 2,
+    "rows-percentage": [
+     6000,
+     4000
+    ],
+    "columns-percentage": [
+     4000,
+     6000
+    ],
+    "cell-child-map": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "show-spacing": true,
+    "spacing": 4,
+    "sensitivity-radius": 20
+   }
+  }
+ ]
+}

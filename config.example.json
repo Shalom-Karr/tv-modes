@@ -1,0 +1,14 @@
+{
+  "tvId": "",
+  "tvHz": 60,
+  "sideId": "",
+  "port": 3050,
+  "weather": { "name": "New York", "latitude": 40.71, "longitude": -74.01, "unit": "fahrenheit" },
+  "sites": [
+    { "name": "Example site", "url": "https://example.com/" }
+  ],
+  "services": [
+    { "name": "Local web server", "port": 8080 }
+  ],
+  "board": "examples/board.json"
+}
